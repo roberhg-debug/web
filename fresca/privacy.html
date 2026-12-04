@@ -19,13 +19,14 @@
     <main>
       <span class="badge">RGPD · App Store &amp; Google Play</span>
       <h1>Política de Privacidad de Fresca</h1>
-      <p><strong>Última actualización:</strong> 1 de diciembre de 2026</p>
+      <p><strong>Última actualización:</strong> 3 de diciembre de 2026</p>
       <p>En <strong>Fresca</strong> diseñamos tu lista de la compra priorizando la privacidad: <strong>sin anuncios, sin rastreadores publicitarios y sin venta de datos</strong>.</p>
       <h2>1. Responsable del tratamiento (RGPD / LOPDGDD)</h2>
       <p><strong>Responsable:</strong> Eina Nova Studio<br /><strong>Ubicación:</strong> Palma (Illes Balears), España<br /><strong>Correo de privacidad y derechos RGPD:</strong> <a href="mailto:einanovastudio@gmail.com">einanovastudio@gmail.com</a></p>
       <h2>2. Datos tratados y finalidad</h2>
       <ul>
-        <li><strong>Nombre/alias, correo electrónico opcional y listas de la compra:</strong> guardados localmente en tu dispositivo. Si compartes una lista por email o código, se sincronizan mediante conexión cifrada TLS en Firebase Cloud Firestore exclusivamente para mostrar y actualizar esa lista entre sus participantes.</li>
+        <li><strong>Nombre o alias y listas de la compra:</strong> guardados en tu dispositivo. Solo si decides compartir una lista, esa lista se guarda cifrada en tránsito en Firebase Cloud Firestore (Google) para mostrarla y actualizarla entre las personas que tienen su código. Para ello la app crea un identificador anónimo (Firebase Authentication), sin correo ni contraseña. Al dejar de compartir o borrar tus datos, sales de la lista; si eras el último participante, la lista se borra de la nube.</li>
+        <li><strong>Avisos de listas compartidas (opcional):</strong> solo si los activas, guardamos en Firebase Cloud Firestore (Google) un identificador de notificaciones de tu dispositivo (token de Firebase Cloud Messaging) asociado a tu identificador anónimo. Lo usamos únicamente para avisarte cuando otra persona añade productos a una lista que compartes; el aviso solo dice quién añadió qué y en qué lista. El envío pasa por un servicio propio alojado en Cloudflare, que no guarda el contenido. Base jurídica: tu consentimiento (art. 6.1.a RGPD). El identificador se borra al desactivar los avisos en Ajustes, al dejar tu última lista compartida o al eliminar tus datos.</li>
         <li><strong>Dictado de voz (opcional):</strong> procesado bajo demanda por el reconocimiento de voz del sistema operativo (Apple/Google); nunca almacenamos grabaciones de audio.</li>
         <li><strong>Pagos y suscripciones:</strong> gestionados íntegramente por Apple App Store (StoreKit) o Google Play. No recibimos ni almacenamos tarjetas ni datos bancarios.</li>
       </ul>
